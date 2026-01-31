@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ 修正上滑露白問題（全域設定） */
+html,
+body {
+  @apply bg-gray-950 text-gray-100;
+  /* overscroll-behavior: none; 防止上滑 bounce 露白 */
+}
